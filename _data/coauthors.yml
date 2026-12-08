@@ -1,3 +1,15 @@
+"anantaraman":
+  - firstname: ["Aditya", "A."]
+    url: https://www.linkedin.com/in/adit-anant/
+
+"zhu":
+  - firstname: ["Yuanzhi", "Y."]
+    url: https://yuanzhi-zhu.github.io/
+
+"wang":
+  - firstname: ["Xi", "X."]
+    url: https://triocrossing.github.io/
+
 "adams":
   - firstname: ["Edwin", "E.", "E. P.", "Edwin Plimpton"]
     url: https://en.wikipedia.org/wiki/Edwin_Plimpton_Adams
